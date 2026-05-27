@@ -5,8 +5,8 @@ import path from "path";
 // https://vite.dev/config/
 export default defineConfig({
     plugins: [react()],
-    // Раскомментируйте и измените на имя вашего репозитория для GitHub Pages
-    // base: '/your-repo-name/',
+    // Настройка для GitHub Pages
+    base: "/ads-calc-app/",
     resolve: {
         alias: {
             "@": path.resolve(__dirname, "./src"),
